@@ -96,7 +96,7 @@ SECRET_KEY = _load_secret_key()
 GOOGLE_ANALYTICS_ID = os.environ.get("GOOGLE_ANALYTICS_ID", "")
 SENTRY_DSN = os.environ.get("SENTRY_DSN", "")
 SITE_URL = os.environ.get(
-    "SITE_URL", "http://localhost:8000" if DEBUG else "https://dim-gggl.com"
+    "SITE_URL", "http://localhost:8000" if DEBUG else "https://dimgggl.com"
 )
 
 # Allowed hosts

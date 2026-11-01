@@ -6,7 +6,7 @@ ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
     DEBUG=0 \
     COMPRESS_OFFLINE=1 \
-    ALLOWED_HOSTS=127.0.0.1,localhost,dim-gggl.com,www.dim-gggl.com
+    ALLOWED_HOSTS=127.0.0.1,localhost,dimgggl.com,www.dimgggl.com
 
 WORKDIR /app
 
